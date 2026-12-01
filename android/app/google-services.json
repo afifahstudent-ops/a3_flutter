@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "802907269437",
+    "firebase_url": "https://assessment-3-75312-default-rtdb.firebaseio.com",
+    "project_id": "assessment-3-75312",
+    "storage_bucket": "assessment-3-75312.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:802907269437:android:1f66bc79d0fa5a6807fd54",
+        "android_client_info": {
+          "package_name": "com.example.assessment3_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFKNYir-ibFTXwLiHpSZqucE2d3yig0PY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
